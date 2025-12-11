@@ -1,12 +1,12 @@
 # API Estudiantes
 
-API REST sencilla construida con Laravel para gestionar estudiantes (create, read, update, delete).
+Hola — soy quien creó este repositorio. Esta es una API REST pequeña hecha con Laravel para gestionar estudiantes: listar, crear, editar y eliminar.
 
-**Propósito:** servir como ejemplo didáctico y punto de partida para una API básica de recursos (`students`).
+La preparé como un ejemplo práctico para que puedas aprender a usar Eloquent, migraciones y controladores API.
 
-**Stack:** PHP, Laravel, Eloquent ORM, SQLite/MySQL (configurable), Laravel Sanctum (opcional para auth).
-
-**Estado:** funcional — incluye migración, seeder y un controlador API (`StudentApiController`) con validación básica.
+- **Propósito:** servir como base didáctica para un recurso `students`.
+- **Stack:** PHP, Laravel y Eloquent. Funciona con SQLite, MySQL o Postgres.
+- **Estado:** funcional — incluye migración, seeder y un controlador API (`StudentApiController`) con validaciones básicas.
 
 **Ubicación del código relevante:**
 - `routes/api.php` — define `Route::apiResource('students', StudentApiController::class)`.
@@ -117,5 +117,3 @@ Actualmente las rutas de `students` no están protegidas por middleware en `rout
 - Ampliar validaciones y paginación en `index()` según necesite.
 
 ---
-
-Si quieres que además cree ejemplos de pruebas (`Feature` tests) para los endpoints o que proteja las rutas con autenticación, dime y lo hago.
