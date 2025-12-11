@@ -117,3 +117,5 @@ Actualmente las rutas de `students` no están protegidas por middleware en `rout
 - Ampliar validaciones y paginación en `index()` según necesite.
 
 ---
+
+Hola
